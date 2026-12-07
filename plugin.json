@@ -1,13 +1,28 @@
 {
-  "name": "Tatsukini-Neon-Module-Groups",
-  "id": "tatsukini-neon-module-groups",
-  "version": "1.0.0",
-  "apiVersion": 2,
-  "entry": "index.js",
-  "description": "把不同模块划分进同一模块组，统一管理模块外观与位置尺寸的 NEON//SCOPE 插件。",
-  "author": "Tatsukini",
-  "license": "AGPL-3.0-or-later",
-  "repository": "https://github.com/Tatsukini/Tatsukini-Neon-Module-Groups",
-  "permissions": ["modules", "storage"],
-  "keywords": ["visualizer", "layout", "group", "workflow"]
+    "name":  "Tatsukini-Neon-Module-Groups",
+    "id":  "tatsukini-neon-module-groups",
+    "version":  "1.0.1",
+    "apiVersion":  3,
+    "entry":  "index.js",
+    "description":  "把不同模块划分进同一模块组，统一管理模块外观与位置尺寸的 NEON//SCOPE 插件。",
+    "author":  "Tatsukini",
+    "license":  "AGPL-3.0-or-later",
+    "repository":  "https://github.com/Tatsukini/Tatsukini-Neon-Module-Groups",
+    "permissions":  [
+                        "modules",
+                        "storage"
+                    ],
+    "keywords":  [
+                     "visualizer",
+                     "layout",
+                     "group",
+                     "workflow"
+                 ],
+    "entrypoints":  {
+                        "main":  "index.js"
+                    },
+    "depends":  {
+                    "neon-scope":  "\u003e=0.1.4"
+                },
+    "icon":  "icon.png"
 }
