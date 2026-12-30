@@ -1,4 +1,8 @@
-当前版本需要 Canary 1202_37 或更新版本，插件 API 3。
+**1.0.2 · 宿主 API 3**
+
+支持 Canary 和升级到 API 3 的 Stable。Stable 1228_01 仍为 API 1，无法安装此版本。最低宿主为 0.1.4 构建 1202_37，能力要求见 [plugin.json](plugin.json)。
+
+Canary 频道需要 1202_37 或更新版本，插件 API 3。
 
 # Tatsukini-Neon-Module-Groups
 
@@ -16,7 +20,7 @@ Tatsukini/Tatsukini-Neon-Module-Groups
 
 装好后选中任意模块，属性检查器底部就会出现「模块组管理」面板。
 
-- 需要 NEON//SCOPE Canary API 3（1202_37 起）。
+- Canary 频道需要 NEON//SCOPE Canary API 3（1202_37 起）。
 - 权限：`modules`（注册面板）与 `storage`（把组定义存在本机）。不联网。
 
 ## 用法

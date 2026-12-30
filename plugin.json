@@ -1,7 +1,7 @@
 {
   "name": "Tatsukini-Neon-Module-Groups",
   "id": "tatsukini-neon-module-groups",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "apiVersion": 3,
   "entry": "index.js",
   "description": "把不同模块划分进同一模块组，统一管理模块外观与位置尺寸的 NEON//SCOPE 插件。",
@@ -27,7 +27,8 @@
   "icon": "icon.png",
   "compatibility": {
     "channels": [
-      "canary"
+      "canary",
+      "stable"
     ],
     "minVersion": "0.1.4",
     "minBuild": "1202_37",
